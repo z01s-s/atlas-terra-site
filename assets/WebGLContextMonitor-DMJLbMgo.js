@@ -1,0 +1,1 @@
+import{u as r,b as o}from"./fiber-Ch-LLIYM.js";function l({onLost:e}){const t=r(n=>n.gl.domElement);return o.useEffect(()=>(t.addEventListener("webglcontextlost",e),()=>t.removeEventListener("webglcontextlost",e)),[t,e]),null}export{l as W};

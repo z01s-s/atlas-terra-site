@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 870">
+ <defs>
+  <radialGradient id="depth" cx="50%" cy="43%" r="65%">
+   <stop stop-color="#213632"/><stop offset=".53" stop-color="#101c1b"/><stop offset="1" stop-color="#080c0f"/>
+  </radialGradient>
+  <linearGradient id="stone" x2="100%" y2="30%">
+   <stop stop-color="#080d10"/><stop offset=".74" stop-color="#111b1c"/><stop offset="1" stop-color="#1b2927"/>
+  </linearGradient>
+  <radialGradient id="ground">
+   <stop stop-color="#2a4038" stop-opacity=".62"/><stop offset="1" stop-color="#10191a" stop-opacity="0"/>
+  </radialGradient>
+  <g id="wall">
+   <path fill="url(#stone)" d="M0 0h110l68 134 14 496-84 153H0Z"/>
+   <path fill="#0c1215" d="M48 0h48l41 146 16 488-54 111-6-137-6-461Z"/>
+   <path fill="none" stroke="#526d63" stroke-width="1.5" opacity=".22" d="m110 0 68 134 14 496-84 153"/>
+  </g>
+ </defs>
+ <path fill="url(#depth)" d="M0 0h760v870H0Z"/>
+ <path fill="none" stroke="#5b7a70" stroke-width="1.5" opacity=".12" d="M212 642V232l71-129h194l71 129v410"/>
+ <use href="#wall"/><use href="#wall" transform="translate(760 0) scale(-1 1)"/>
+ <ellipse cx="380" cy="730" rx="295" ry="107" fill="url(#ground)"/>
+</svg>
